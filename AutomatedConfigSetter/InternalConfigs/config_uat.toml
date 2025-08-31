@@ -1,0 +1,30 @@
+# Application Configuration
+[app]
+name = "My Application"
+version = "1.0.0"
+debug = "true"
+environment = "uat"
+
+[database]
+host = "uat-db.example.com"
+port = "5432"
+name = "myapp_uat"
+username = "uat_user"
+password = "uat_pass"
+max_connections = "10"
+
+[api]
+base_url = "https://uat-api.example.com"
+timeout = "30"
+retry_attempts = "3"
+rate_limit = "1000"
+
+[logging]
+level = "DEBUG"
+file_path = "/var/log/myapp-uat.log"
+max_file_size = "10MB"
+
+[features]
+new_ui = "true"
+beta_features = "false"
+analytics = "true"
